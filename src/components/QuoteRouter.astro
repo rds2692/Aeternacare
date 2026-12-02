@@ -4,18 +4,21 @@ import Icon from './Icon.astro';
 const opciones = [
   {
     servicio: 'cuidadora',
+    slug: 'cuidadoras-adulto-mayor',
     titulo: 'Cuidadora',
     cta: 'Cotizar cuidadora',
     texto: 'Para compañía, rutina, alimentación, higiene y apoyo práctico en el hogar.',
   },
   {
     servicio: 'tens',
+    slug: 'tens-a-domicilio',
     titulo: 'TENS',
     cta: 'Cotizar TENS',
     texto: 'Para cuidados técnicos definidos, apoyo posterior a una hospitalización o rutinas con indicación.',
   },
   {
     servicio: 'enfermera',
+    slug: 'enfermeria-a-domicilio',
     titulo: 'Enfermería',
     cta: 'Cotizar enfermería',
     texto: 'Para evaluación, procedimientos y cuidados de mayor complejidad.',
@@ -37,15 +40,20 @@ const opciones = [
           <h3>{opcion.titulo}</h3>
           <p>{opcion.texto}</p>
         </div>
-        <a
-          class="btn btn--primario"
-          href={`/contacto/?servicio=${opcion.servicio}&origen=guia-perfil-${opcion.servicio}#formulario-contacto`}
-          data-analitica={`cotizar-guia-${opcion.servicio}`}
-          data-servicio={opcion.servicio}
-        >
-          {opcion.cta}
-          <Icon name="flecha" size={18} />
-        </a>
+        <div class="grupo-botones">
+          <a
+            class="btn btn--primario"
+            href={`/contacto/?servicio=${opcion.servicio}&origen=guia-perfil-${opcion.servicio}#formulario-contacto`}
+            data-analitica={`cotizar-guia-${opcion.servicio}`}
+            data-servicio={opcion.servicio}
+          >
+            {opcion.cta}
+            <Icon name="flecha" size={18} />
+          </a>
+          <a class="enlace-flecha" href={`/servicios/${opcion.slug}/`}>
+            Ver alcance y valores <span aria-hidden="true">→</span>
+          </a>
+        </div>
       </article>
     ))}
   </div>

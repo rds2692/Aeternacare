@@ -9,8 +9,8 @@ export function getStaticPaths() {
 
 const { servicio } = Astro.props;
 const canonical = `/servicios/${servicio.slug}/`;
-const titulo = `${servicio.titulo} | Aeterna Care`;
-const descripcion = `${servicio.descripcion} Cotiza disponibilidad, horario y valor referencial con Aeterna Care.`;
+const titulo = `${servicio.tituloSEO ?? servicio.titulo} | Aeterna Care`;
+const descripcion = servicio.metaDescripcion;
 const cotizarHref = `/contacto/?servicio=${servicio.cotizacion}&origen=servicio-${servicio.slug}#formulario-contacto`;
 const guiasRelacionadas: Record<string, Array<{ href: string; titulo: string }>> = {
   'cuidadoras-adulto-mayor': [
@@ -76,7 +76,7 @@ const jsonLd = [
           >Cotizar este servicio</a>
           <a
             class="btn btn--whatsapp"
-            href={whatsappLink(`Hola, quiero cotizar ${servicio.nombre.toLowerCase()} a domicilio. Mi comuna es: `)}
+            href={whatsappLink(`Hola, quiero cotizar ${servicio.nombre}. Mi comuna es: `)}
             target="_blank"
             rel="noopener"
             data-analitica={`whatsapp-cotizar-servicio-${servicio.slug}`}
@@ -106,6 +106,43 @@ const jsonLd = [
           data-servicio={servicio.cotizacion}
         >Solicitar cotización <span aria-hidden="true">→</span></a>
       </aside>
+    </div>
+  </section>
+
+  <section class="seccion seccion--blanca" aria-labelledby={`cuando-contratar-${servicio.cotizacion}`}>
+    <div class="contenedor landing__contenido">
+      <div>
+        <h2 id={`cuando-contratar-${servicio.cotizacion}`}>Cuándo contratar {servicio.nombre} en Santiago</h2>
+        <p>{servicio.detalle}</p>
+        <ul class="lista-simple landing__lista">
+          {servicio.cuandoContratar.map((caso) => <li>{caso}</li>)}
+        </ul>
+      </div>
+      <aside class="nota-alcance">
+        <h3>Cotiza según tu comuna y horario</h3>
+        <p>Revisamos la comuna, la modalidad, las horas de apoyo y el perfil profesional antes de confirmar disponibilidad y valor.</p>
+        <a class="enlace-flecha" href="/comunas/">Revisar comunas de atención <span aria-hidden="true">→</span></a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="seccion seccion--blanca" aria-labelledby="preguntas-servicio-titulo">
+    <div class="contenedor landing__faq">
+      <div class="encabezado">
+        <h2 id="preguntas-servicio-titulo">Preguntas frecuentes sobre {servicio.nombre}</h2>
+        <p>Respuestas directas antes de solicitar una cotización.</p>
+      </div>
+      {servicio.preguntas.map((item) => (
+        <details class="faq">
+          <summary>{item.pregunta}</summary>
+          <p>{item.respuesta}</p>
+        </details>
+      ))}
+      <p class="nota-alcance">
+        Si todavía no sabes qué perfil corresponde, revisa la guía
+        <a href="/blog/cuidadora-tens-o-enfermera/">cuidadora, TENS o enfermera</a> y
+        <a href={cotizarHref}>solicita orientación y cotización</a>.
+      </p>
     </div>
   </section>
 

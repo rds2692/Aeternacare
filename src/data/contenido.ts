@@ -191,7 +191,7 @@ export const ctaFinal = {
 
 export const guiaSEO = [
   { titulo: 'Cuidado de adulto mayor a domicilio: qué incluye y cómo funciona', href: '/blog/cuidado-adulto-mayor-domicilio-santiago/' },
-  { titulo: 'Cuidadora, TENS o enfermera: cuál necesita tu familiar', href: '/blog/cuidadora-tens-o-enfermera/' },
+  { titulo: '¿TENS y enfermera son lo mismo? Diferencias y cuándo contratar', href: '/blog/cuidadora-tens-o-enfermera/' },
   { titulo: 'Cuánto cuesta cuidar a un adulto mayor en Santiago', href: '/blog/cuanto-cuesta-cuidado-adulto-mayor-santiago/' },
   { titulo: 'Cuidado por horas, turnos o 24 horas', href: '/blog/turnos-cuidado-adulto-mayor/' },
   { titulo: 'Cómo elegir una cuidadora para un adulto mayor', href: '/blog/elegir-cuidadora-adulto-mayor/' },

@@ -7,6 +7,7 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     fecha: z.coerce.date(),
+    actualizado: z.coerce.date().optional(),
     autor: z.string().default('Equipo Aeterna Care'),
     lectura: z.string().default('5 min'),
   }),

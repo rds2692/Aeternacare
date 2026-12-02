@@ -17,7 +17,8 @@ export async function getStaticPaths() {
 const { entrada } = Astro.props;
 const { Content } = await render(entrada);
 
-const formatoFecha = new Intl.DateTimeFormat('es-CL', { dateStyle: 'long' });
+const formatoFecha = new Intl.DateTimeFormat('es-CL', { dateStyle: 'long', timeZone: 'UTC' });
+const fechaModificacion = entrada.data.actualizado ?? entrada.data.fecha;
 const url = `${site.dominio}/blog/${entrada.id}/`;
 
 const migas = [
@@ -33,7 +34,7 @@ const jsonLd = [
     headline: entrada.data.title,
     description: entrada.data.description,
     datePublished: entrada.data.fecha.toISOString(),
-    dateModified: entrada.data.fecha.toISOString(),
+    dateModified: fechaModificacion.toISOString(),
     author: { '@type': 'Organization', name: entrada.data.autor },
     publisher: { '@id': `${site.dominio}/#organizacion` },
     mainEntityOfPage: url,
@@ -75,6 +76,9 @@ const jsonLd = [
           </time>
           <span>{entrada.data.lectura} de lectura</span>
           <span>{entrada.data.autor}</span>
+          {entrada.data.actualizado && (
+            <span>Actualizado el {formatoFecha.format(entrada.data.actualizado)}</span>
+          )}
         </p>
         <p>{entrada.data.description}</p>
       </div>

@@ -1,14 +1,17 @@
 ---
-title: 'Cuidadora, TENS o enfermera: diferencias y funciones'
-description: 'Compara cuidadora, TENS y enfermera a domicilio: funciones, límites y cuándo conviene cada perfil para cuidar a un adulto mayor.'
+title: '¿TENS y enfermera son lo mismo? Diferencias y cuándo contratar'
+description: 'No, TENS y enfermera no son lo mismo. Compara funciones, formación y límites de cuidadora, TENS y enfermería, y cotiza el apoyo adecuado.'
 fecha: 2026-09-22
+actualizado: 2026-12-02
 autor: Equipo Aeterna Care
 lectura: '6 min'
 ---
 
-Cuando una familia busca cuidado de adultos mayores a domicilio, una de las confusiones más frecuentes es usar estas palabras
-como sinónimos. No lo son, y entender la diferencia evita dos problemas: pagar por algo que no se
-necesita o contratar a alguien que no puede hacerse cargo de lo que sí se necesita.
+**No, TENS y enfermera no son lo mismo.** La TENS es personal técnico que trabaja bajo indicación
+y supervisión; la enfermera o enfermero tiene formación universitaria y asume evaluación y
+cuidados de mayor complejidad. También es distinto el rol de una cuidadora. Entender esta
+diferencia evita pagar por un perfil que no corresponde o contratar a alguien que no puede
+hacerse cargo de lo que la persona necesita.
 
 ## Respuesta rápida: cuál necesitas
 
@@ -19,6 +22,11 @@ necesita o contratar a alguien que no puede hacerse cargo de lo que sí se neces
 | Evaluación o procedimientos de mayor complejidad | Enfermera o enfermero | [Cotizar enfermería](/contacto/?servicio=enfermera&origen=guia-perfil-enfermera#formulario-contacto) |
 
 La indicación médica vigente y el nivel de autonomía pueden cambiar esta respuesta. Si no tienes claridad, [solicita orientación y cotización](/contacto/?servicio=no-se&origen=guia-perfil-no-se#formulario-contacto).
+
+Si ya identificaste el perfil, revisa el alcance y los valores antes de cotizar:
+[cuidadora de adulto mayor](/servicios/cuidadoras-adulto-mayor/),
+[TENS a domicilio](/servicios/tens-a-domicilio/) y
+[enfermera a domicilio](/servicios/enfermeria-a-domicilio/).
 
 ## Cuidadora o acompañante
 
@@ -38,8 +46,10 @@ indicación médica o cuidados de alta complejidad. Si eso se requiere, hay que 
 
 ## TENS (técnico en enfermería de nivel superior)
 
-Es personal con formación técnica en enfermería. Trabaja bajo indicación y supervisión
-profesional.
+En Chile, TENS es la denominación habitual del técnico en enfermería de nivel superior. Es
+personal con formación técnica en enfermería que trabaja bajo indicación y supervisión
+profesional. «Auxiliar de enfermería» puede usarse de forma genérica en una búsqueda, pero no
+siempre describe la misma formación ni el mismo alcance que un TENS.
 
 **Qué aporta:** apoyo en cuidados que requieren más técnica, control de signos vitales cuando
 está indicado, apoyo en la administración de medicamentos según prescripción, colaboración en
